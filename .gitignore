@@ -1,0 +1,11 @@
+# Ignore runtime uploads and local scratch files
+uploads/
+scratch/
+face_recognition_models-master/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.vscode/
+.idea/
